@@ -2,6 +2,9 @@
 """
 Printing Hello world. 
 """
+
+print("Hello world..")
+
 print('''
 Hello World..
 I am Anmol Bhandari.
@@ -23,8 +26,8 @@ print(bool(c))
 """
 anmol=1
 _anmol=2
-4anmol=1
-anmol bhandari=3
+4anmol=1  #error
+anmol bhandari=3  #error
 anmol-bhandari=4
 anmol_bhandari=5
 

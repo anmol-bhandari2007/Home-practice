@@ -38,3 +38,34 @@ print(d)      #false
 
 d= 7==7  # check the value is equals to 7 or not
 print(d)     #true
+
+# Truth  table
+# or
+print("True or False:", True or False)
+print("True or True:", True or True)
+print("False or True:", False or True)
+print("False or False:", False or False)
+# And
+print("True and False:", True and False)
+print("True and True:", True and True)
+print("False and True:", False and True)
+print("False and False:", False and False)
+#not 
+print(not(True))
+
+#is
+a=[40,50,90,80]
+b=a
+print(a is b)
+
+#in
+fruits= ['apple','grape','orange']
+print("apple" in fruits)
+
+a=5
+b=3
+print(a & b)
+print(~a)
+print(a^b)
+print(a<<1)
+print(b>>2)
